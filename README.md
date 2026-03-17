@@ -1,10 +1,4 @@
-Goatphone Sistema de comparación de celulares
-
-EQUIPO N° 15: PROGOAT
-Delgado Maria del Rosario
-Diaz Carlos Emanuel
-Gianello Ramiro Valentin
-Leo Julieta Adriana 
+Sistema de comparación de celulares
 
 Pasos para ejecutar el Programa
 
